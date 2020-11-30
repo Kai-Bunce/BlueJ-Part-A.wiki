@@ -2,11 +2,11 @@ Testing
 ### Black Box Testing (10 marks)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |Product added  |Test successful|
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |Product added |Test successful |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |Product added |Test successful |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |Product added  |Test successful|
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |Product added |Test successful|
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
