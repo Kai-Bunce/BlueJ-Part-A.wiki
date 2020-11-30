@@ -18,7 +18,7 @@ Testing
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | Displayed products low on stock|Test Succesful"C:\Users\Kai\Desktop\Github\BlueJ-Part-A\app05-stock\Lowstock test" |
 
 
 Evaluation:
